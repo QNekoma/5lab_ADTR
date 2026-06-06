@@ -1,0 +1,4 @@
+metric,value
+max_abs_idft_error_manual,4.39648317751562e-14
+max_abs_ifft_error_numpy,1.3322676295501878e-15
+max_abs_dft_diff_manual_vs_numpy,3.193510197050824e-12
